@@ -1,0 +1,95 @@
+{
+  "_notes": "Gold labels were hand-annotated by reading the full source text. 'source' = 'scraped_vault' means the text was pulled and reconstructed from the live ChromaDB vault at data/rbi_vault (real RBI press releases, run through clean_content() to strip nav/footer boilerplate). 'source' = 'constructed_for_eval_coverage' means the snippet was written by hand to exercise entity types (CIRCULAR_REFERENCE, additional ORGANIZATION/INSTRUMENT values) that don't appear in the 3 documents available in the vault at the time this eval was built. This is a small initial set (5 documents, ~80 gold entities) intended to be expanded as the live vault accumulates more scraped documents -- see README for how to add cases.",
+  "documents": [
+    {
+      "id": "rbi_62580_state_govt_securities",
+      "source": "scraped_vault",
+      "prid": "62580",
+      "text": "Auction of State Government Securities The following State Governments have offered to sell stock by way of auction, for an aggregate amount of \u20b911,500 Crore (Face Value). Sr. No. State Amount to be raised (\u20b9 Crore) Tenor (Year) Type of Auction 1. Maharashtra 1600 08 Yield 1600 18 Yield 800 28 Yield 2. Punjab 1300 12 Yield 3. Rajasthan 1200 10 Yield 1000 Re-issue of 7.99% Rajasthan SGS 2041, issued on March 30, 2026 Price 1000 23 Yield 4. Telangana 1000 07 Yield 1000 11 Yield 1000 21 Yield Total 11500 The auction will be conducted on the Reserve Bank of India Core Banking Solution (E-Kuber) system on April 21, 2026 (Tuesday). The Government Stock up to ten per cent of the notified amount of the sale of each stock will be allotted to eligible individuals and institutions, subject to a maximum limit of one per cent of its notified amount for a single bid per stock as per the Scheme for Non-competitive Bidding Facility. Individual investors can also place bids as per the non-competitive scheme through the Retail Direct portal. Such physical bids should be submitted to the Public Debt Office before the auction timing ends. Stock will be issued for a minimum nominal amount of \u20b910,000.00 and in multiples of \u20b910,000.00 thereafter. The results of the auction will be announced on April 21, 2026 (Tuesday) and payment by successful bidders will be made during banking hours on April 22, 2026 (Wednesday) at Mumbai and at respective Regional Offices of RBI. The Stocks will be governed by the provisions of the Government Securities Act, 2006 and the Government Securities Regulations, 2007. The investment in State Government Stocks will be reckoned as an eligible investment in Government Securities by banks for the purpose of Statutory Liquidity Ratio (SLR) under Section 24 of the Banking Regulation Act, 1949.",
+      "gold_entities": [
+        {"text": "\u20b911,500 Crore", "type": "MONETARY_AMOUNT"},
+        {"text": "\u20b910,000.00", "type": "MONETARY_AMOUNT"},
+        {"text": "7.99%", "type": "PERCENTAGE"},
+        {"text": "ten per cent", "type": "PERCENTAGE"},
+        {"text": "one per cent", "type": "PERCENTAGE"},
+        {"text": "March 30, 2026", "type": "DATE"},
+        {"text": "April 21, 2026", "type": "DATE"},
+        {"text": "April 22, 2026", "type": "DATE"},
+        {"text": "State Government Securities", "type": "INSTRUMENT"},
+        {"text": "Government Securities", "type": "INSTRUMENT"},
+        {"text": "Reserve Bank of India", "type": "ORGANIZATION"},
+        {"text": "RBI", "type": "ORGANIZATION"},
+        {"text": "Retail Direct", "type": "ORGANIZATION"},
+        {"text": "Public Debt Office", "type": "ORGANIZATION"},
+        {"text": "Government Securities Act, 2006", "type": "LEGAL_REFERENCE"},
+        {"text": "Government Securities Regulations, 2007", "type": "LEGAL_REFERENCE"},
+        {"text": "Banking Regulation Act, 1949", "type": "LEGAL_REFERENCE"},
+        {"text": "Section 24 of the Banking Regulation Act, 1949", "type": "REGULATORY_CITATION"}
+      ]
+    },
+    {
+      "id": "rbi_62579_sgb_redemption",
+      "source": "scraped_vault",
+      "prid": "62579",
+      "text": "Premature redemption under Sovereign Gold Bond (SGB) Scheme - Redemption Price for premature redemption of SGB 2020-21 Series-VII due on April 20, 2026. In terms of GOI notification dated October 09, 2020 (SGB 2020-21 Series-VII-Issue date October 20, 2020) on Sovereign Gold Bond Scheme, premature redemption of Gold Bond may be permitted after fifth year from the date of issue. The redemption price of SGB shall be based on simple average of closing price of gold of 999 purity of previous three business days from the date of redemption, as published by the India Bullion and Jewellers Association Ltd (IBJA). Accordingly, the redemption price for premature redemption due on April 20, 2026, shall be \u20b915,254/- (Rupees Fifteen Thousand Two Hundred and Fifty Four Only) per unit of SGB based on the simple average of closing price of gold for the three business days i.e., April 15, April 16, and April 17, 2026.",
+      "gold_entities": [
+        {"text": "Sovereign Gold Bond", "type": "INSTRUMENT"},
+        {"text": "SGB", "type": "INSTRUMENT"},
+        {"text": "April 20, 2026", "type": "DATE"},
+        {"text": "October 09, 2020", "type": "DATE"},
+        {"text": "October 20, 2020", "type": "DATE"},
+        {"text": "April 17, 2026", "type": "DATE"},
+        {"text": "IBJA", "type": "ORGANIZATION"},
+        {"text": "\u20b915,254/-", "type": "MONETARY_AMOUNT"}
+      ]
+    },
+    {
+      "id": "rbi_62577_treasury_bills",
+      "source": "scraped_vault",
+      "prid": "62577",
+      "text": "Auction of 91-Day, 182-Day and 364-Day Treasury Bills. Reserve Bank of India announces the auction of Government of India Treasury Bills as per the following details: Sr. No. Treasury Bill Notified Amount (\u20b9 crore) Auction Date Settlement Date 1 91-Day 12,000 April 22, 2026 (Wednesday) April 23, 2026 (Thursday) 2 182-Day 6,000 3 364-Day 6,000 Total 24,000. The sale will be subject to the terms and conditions specified in the General Notification dated March 26, 2025, issued by Government of India. State Governments, Union Territories with legislature, eligible Provident Funds in India, designated Foreign Central Banks can participate on non-competitive basis. For retail investors, the allocation will be restricted to a maximum of 5 percent of the notified amount. Individual investors can also place bids through the Retail Direct portal. Bids for the auction should be submitted on Wednesday, April 22, 2026. Payment by successful bidders will have to be made on Thursday, April 23, 2026. Such physical bids should be submitted to the Public Debt Office before the auction timing ends.",
+      "gold_entities": [
+        {"text": "91-Day", "type": "TENOR"},
+        {"text": "182-Day", "type": "TENOR"},
+        {"text": "364-Day", "type": "TENOR"},
+        {"text": "Treasury Bills", "type": "INSTRUMENT"},
+        {"text": "Treasury Bill", "type": "INSTRUMENT"},
+        {"text": "Reserve Bank of India", "type": "ORGANIZATION"},
+        {"text": "Retail Direct", "type": "ORGANIZATION"},
+        {"text": "Public Debt Office", "type": "ORGANIZATION"},
+        {"text": "April 22, 2026", "type": "DATE"},
+        {"text": "April 23, 2026", "type": "DATE"},
+        {"text": "March 26, 2025", "type": "DATE"},
+        {"text": "5 percent", "type": "PERCENTAGE"}
+      ]
+    },
+    {
+      "id": "synthetic_circular_repo_rate",
+      "source": "constructed_for_eval_coverage",
+      "text": "In terms of circular RBI/2025-26/45 dated November 12, 2025, the Reserve Bank of India revised the repo rate by 25 basis points to 6.50%. Banks and NBFCs are required to comply with the Foreign Exchange Management Act, 1999 while reporting cross-border transactions exceeding \u20b950 Lakh.",
+      "gold_entities": [
+        {"text": "RBI/2025-26/45", "type": "CIRCULAR_REFERENCE"},
+        {"text": "November 12, 2025", "type": "DATE"},
+        {"text": "Reserve Bank of India", "type": "ORGANIZATION"},
+        {"text": "NBFC", "type": "ORGANIZATION"},
+        {"text": "6.50%", "type": "PERCENTAGE"},
+        {"text": "Foreign Exchange Management Act, 1999", "type": "LEGAL_REFERENCE"},
+        {"text": "\u20b950 Lakh", "type": "MONETARY_AMOUNT"}
+      ]
+    },
+    {
+      "id": "synthetic_gsec_settlement",
+      "source": "constructed_for_eval_coverage",
+      "text": "SEBI and the Reserve Bank of India jointly clarified norms for G-Sec settlement under the Companies Act, 2013. The auction for Cash Management Bills worth \u20b98,000 Crore is scheduled for December 5, 2025.",
+      "gold_entities": [
+        {"text": "SEBI", "type": "ORGANIZATION"},
+        {"text": "Reserve Bank of India", "type": "ORGANIZATION"},
+        {"text": "G-Sec", "type": "INSTRUMENT"},
+        {"text": "Cash Management Bills", "type": "INSTRUMENT"},
+        {"text": "Companies Act, 2013", "type": "LEGAL_REFERENCE"},
+        {"text": "\u20b98,000 Crore", "type": "MONETARY_AMOUNT"},
+        {"text": "December 5, 2025", "type": "DATE"}
+      ]
+    }
+  ]
+}
